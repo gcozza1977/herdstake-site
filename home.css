@@ -133,18 +133,8 @@
 .planned{margin-top:22px;font-size:14.5px;line-height:1.55;color:var(--soft)}
 .planned b{display:inline-block;margin-right:8px;padding:2px 9px;border:1px solid var(--rule);border-radius:999px;font:700 11.5px/1.5 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-text)}
 
-/* ---------- free tools (light gray) ---------- */
-.tools2{background:var(--gray)}
-.tools2-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:40px 80px;align-items:start}
-.tlist{border-top:3px solid var(--ink)}
-.tlist a{display:grid;grid-template-columns:200px minmax(0,1fr) auto;align-items:center;gap:6px 24px;min-height:72px;padding:16px 0;border-bottom:1px solid var(--rule)}
-.tlist .tk{font:700 12.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
-.tlist b{font-size:17.5px;line-height:1.35;font-weight:600;color:var(--ink)}
-.tlist .tg{font-size:15px;font-weight:700;color:var(--orange-text);white-space:nowrap}
-.tlist a:hover b{text-decoration:underline;text-underline-offset:4px}
-
 /* ---------- FAQ (white) ---------- */
-.faq2{background:#fff}
+.faq2{background:var(--gray)}
 .faq2 .faq{margin-top:28px;border-top:3px solid var(--ink);max-width:880px}
 .faq2 .faq details{padding:0;border-bottom:1px solid var(--rule)}
 .faq2 .faq summary{padding:24px 0;font-size:20px;line-height:1.35;color:var(--ink)}
@@ -187,15 +177,13 @@
  .proof ul{grid-template-columns:1fr}
  .proof li,.proof li+li{padding:22px 0;border-left:0}
  .proof li+li{border-top:1px solid var(--rule)}
- .checks7-in,.price2-in,.tools2-in,.ask2-in{grid-template-columns:1fr}
+ .checks7-in,.price2-in,.ask2-in{grid-template-columns:1fr}
  .checks7-copy{position:static}
  .steps,.trust{grid-template-columns:1fr}
  .steps li,.steps li+li{padding:28px 0;border-left:0}
  .steps li+li{border-top:1px solid rgba(11,13,12,.18)}
  .trust>div,.trust>div+div{padding:28px 0;border-left:0}
  .trust>div+div{border-top:1px solid var(--rule)}
- .tlist a{grid-template-columns:1fr auto}
- .tlist .tk{grid-column:1/-1}
 }
 @media(max-width:560px){
  .home{font-size:16.5px}
@@ -207,8 +195,6 @@
  .offer{padding:30px 24px}
  .aform2{padding:26px 20px}
  .cklist li{grid-template-columns:38px 1fr}
- .tlist a{grid-template-columns:1fr}
- .tlist .tg{white-space:normal}
 }
 
 /* photos from the supplied 8K set */

@@ -228,17 +228,11 @@
 .proof li span{font-size:15px;line-height:1.4}
 /* why it matters */
 .home section.why{padding:0;background:var(--gray)}
-.why-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.2fr) minmax(0,.9fr);align-items:stretch;gap:0;max-width:1440px;margin:0 auto}
+.why-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.5fr);align-items:stretch;gap:0;max-width:1440px;margin:0 auto}
 .why-ph{display:block;width:100%;height:100%;min-height:300px;object-fit:cover}
 .why-copy{padding:56px 44px;align-self:center}
 .why-copy h2{font-size:clamp(30px,3.2vw,46px)}
 .why-copy p{margin-top:16px;font-size:17px;line-height:1.55}
-.why-stat{align-self:center;margin:40px 44px 40px 0;display:flex;flex-direction:column;gap:12px;text-align:center}
-.why-stat>div{background:var(--pale);border-radius:14px;padding:18px 12px}
-.why-stat b{display:block;font:700 clamp(38px,4vw,56px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.03em;color:#e8721c}
-.why-stat span{display:block;margin-top:4px;font:600 22px/1.2 "Inter Tight",Inter,sans-serif;color:var(--ink)}
-.why-stat small{font-size:12.5px;line-height:1.4;color:var(--soft)}
-.why-stat small a{text-decoration:underline}
 /* seven checks: two columns of icon rows */
 .home section.checks7{padding:52px 0 52px}
 .checks7 .wrap{display:block}
@@ -288,14 +282,14 @@
 .p2-cta{padding:40px 36px 40px 8px;display:flex;flex-direction:column;justify-content:center;gap:20px;align-items:flex-start;border-left:0}
 .p2-cta p{font-size:16px;line-height:1.5}
 @media(max-width:1080px){
- .why-in{grid-template-columns:1fr 1fr}.why-ph{grid-column:1/-1;min-height:0;height:auto;aspect-ratio:21/8}.why-copy{padding:36px 28px}.why-stat{margin:24px 28px 24px 0}
+ .why-in{grid-template-columns:1fr 1fr}.why-ph{grid-column:1/-1;min-height:0;height:auto;aspect-ratio:21/8}.why-copy{padding:36px 28px;grid-column:1/-1}
  .proc-in{grid-template-columns:1fr}.proc-ph{max-height:320px}
  .p2-band{grid-template-columns:1fr 1.4fr}.p2-ph{grid-column:1/-1;min-height:0;height:auto;aspect-ratio:21/8}.p2-cta{padding:0 40px 36px;grid-column:1/-1}
 }
 @media(max-width:760px){
  .home .nav .pill.req{display:none}.home .nav .drawer .pill.req{display:block}
  .proof ul{grid-template-columns:1fr}.proof li,.proof li+li{padding:18px 0;border-left:0}.proof li+li{border-top:1px solid var(--rule)}
- .why-in{grid-template-columns:1fr}.why-copy{padding:32px 22px 8px}.why-stat{margin:16px 22px 32px;flex-direction:row;flex-wrap:wrap}.why-stat>div{flex:1 1 140px}.why-stat small{flex:1 1 100%}
+ .why-in{grid-template-columns:1fr}.why-copy{padding:32px 22px}
  .cklist{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}
  .proc .steps{grid-template-columns:1fr;gap:26px}.proc .steps li,.proc .steps li+li{padding:0}.proc .steps li:not(:last-child)::after{content:none}
  .trust{grid-template-columns:1fr;gap:24px}.trust>div,.trust>div+div{padding:0;border-left:0}

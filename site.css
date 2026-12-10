@@ -52,6 +52,7 @@ h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.035em;line-
 /* sections */
 section{padding:112px 0}
 .eyebrow{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
+h1,h2,h3{text-wrap:pretty}
 h2{font-size:clamp(32px,4vw,52px);margin:16px 0 18px;max-width:820px}
 h2 em{font-style:normal;color:#a7aaa5}
 .lede{font-size:18.5px;color:var(--muted);max-width:620px}
